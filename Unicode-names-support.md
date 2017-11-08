@@ -8,7 +8,7 @@ for postgresql,
 
 
 ---
-For MySQL, also make sure encoding is `UTF-8 Unicode (utf8mb4) and Collation is `utf8_general_ci`in the following columns (and/or the whole database).
+For MySQL, also make sure encoding is `UTF-8 Unicode (utf8mb4)` and Collation is `utf8_general_ci`in the following columns (and/or the whole database).
   * forts.name
   * gym_defenders.owner_name
   * gym_defenders.nickname
