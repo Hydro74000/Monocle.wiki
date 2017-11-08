@@ -1,16 +1,5 @@
 ## Getting Started Tips & FAQs
 
-**Monocle Upgrading**
-
-The `develop` branch changes almost daily.  To ensure you are on the most recent `develop` build, from your base monocle directory:
-```
-git clone https://github.com/Noctem/Monocle.git
-cd Monocle
-git checkout develop
-git pull
-pip3 install -U -r requirements.txt
-```
-
 **Installing Python 3.6 on Linux**
 ```
 apt-get update
@@ -48,32 +37,6 @@ Optionally, here are a couple of tools that will let you create the full boundar
 **Q: What is the format to use for my accounts in config.py if they all have same passwords/provider?**
 
 `ACCOUNTS = [['x'], ['y']]`
-
-**Q. What do the dots represent in the console status display?**
-
-Dots meaning:
-```        
-        . = visited more than a minute ago
-        , = visited less than a minute ago, no pokemon seen
-        0 = visited less than a minute ago, no pokemon or forts seen
-        : = visited less than a minute ago, pokemon seen
-        ! = currently visiting
-        | = cleaning bag
-        $ = spinning a PokéStop
-        * = sending a notification
-        ~ = encountering a Pokémon
-        I = initial, haven't done anything yet
-        » = waiting to log in (limited by SIMULTANEOUS_LOGINS)
-        ° = waiting to start app simulation (limited by SIMULTANEOUS_SIMULATION)
-        ∞ = bootstrapping
-        L = logging in
-        A = simulating app startup
-        T = completing the tutorial
-        X = something bad happened
-        H = waiting for the next period on the hashing server
-        C = CAPTCHA
-```
-Other letters: various errors and procedures
 
 **Q. What is the TTH of a spawn point?**
 Time_Til_Hidden, which means the exact time when a Pokemon despawns.
