@@ -1,3 +1,8 @@
+
+# Don't forget
+To read [Monkey-Specific page](https://github.com/Hydro74000/Monocle/wiki/Monkey-Specific-(this-fork)) after installing
+
+
 ## Getting Started Tips & FAQs
 
 **Installing Python 3.6 on Linux**
