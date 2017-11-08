@@ -1,4 +1,6 @@
-Due to fork battles, webhook formatting for raids are non-standardized. A webhook adapter is provided for raids in order to adjust raid webhook depending on your needs. You can use it to set up third party programs suck as PokeAlarm.
+Due to fork battles, webhook formatting for raids are non-standardized. A webhook adapter is provided for raids in order to adjust raid webhook depending on your needs. You can use it to set up third party programs such as PokeAlarm.
+
+Note that PokeAlarm doesn't support Monocle gym names. [This fork](https://github.com/Hydro74000/PokeAlarm) has been modified to support them.
 
     #####
     ## Webhook formatting config
