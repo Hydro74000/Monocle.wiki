@@ -1,4 +1,4 @@
-It is required to use `https://github.com/Falaris01/aiopogo` in requirements.txt. Other one will not work due tu GOHASH integration.
+It is required to use `https://github.com/Falaris01/aiopogo` in requirements.txt. Other one will not work due tu GOHASH integration. If you want to use ZeChrale's aiopogo, you have to checkout the no_gohash branch (same level as develop one)
 
 # DB Setup
 Refer to [DB Migration - alembic](https://github.com/Hydro74000/Monocle/wiki/DB-Migration-alembic) for details.
@@ -6,7 +6,7 @@ Refer to [DB Migration - alembic](https://github.com/Hydro74000/Monocle/wiki/DB-
 ## Fresh db
 -- Run alembic upgrade head
 
-## Migration from Noctem/Monocle original fork
+## Migration from ZeChrales/Monocle or Noctem original fork
 -- Run the following SQLs in your DB.
 
     sql/cp.sql
@@ -32,6 +32,9 @@ and then
     ### Toggles scanning gyms for gym_defenders.
     ### Set this to False if you want to call GYM_GET_INFO RPC only for gym names.
     #GYM_DEFENDERS = True
+
+    # notify gyms data updates to webhooks (default = False)
+    #NOTIFY_GYMS_WEBHOOK = False
 
 ## Webhook formatting config
     #####
