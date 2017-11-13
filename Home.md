@@ -2,7 +2,7 @@
 # Don't forget
 To read [Monkey-Specific page](https://github.com/Hydro74000/Monocle/wiki/Monkey-Specific-(this-fork)) after installing
 
-Thanks to Monkey for his awesome job !
+Thanks to MonkeyTedBaker for his awesome job !
 
 
 
