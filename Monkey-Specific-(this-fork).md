@@ -1,4 +1,5 @@
-It is required to use `https://github.com/Falaris01/aiopogo` in requirements.txt. Other one will not work due tu GOHASH integration. If you want to use ZeChrale's aiopogo, you have to checkout the no_gohash branch (same level as develop one)
+It is required to use `https://github.com/Falaris01/aiopogo` in requirements.txt. Other one will not work due tu GOHASH integration.  
+If you want to use ZeChrale's aiopogo, you have to checkout the no_gohash branch (same level as develop one)
 
 # DB Setup
 Refer to [DB Migration - alembic](https://github.com/Hydro74000/Monocle/wiki/DB-Migration-alembic) for details.
