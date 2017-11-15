@@ -7,19 +7,10 @@ Refer to [DB Migration - alembic](https://github.com/Hydro74000/Monocle/wiki/DB-
 ## Fresh db
 -- Run alembic upgrade head
 
-## Migration from ZeChrales/Monocle or Noctem original fork
--- Run the following SQLs in your DB.
-
-    sql/cp.sql
-    sql/form_and_gender.sql
-    sql/gymplus.sql
-
-and then
--- Run `alembic upgrade head`
-
 
 ## Migration from other forks
--- Run `alembic upgrade head --sql` to print the migration SQL scripts and see which are necessary in your DB.
+-- Run `alembic upgrade head --sql > forkmigration.sql` to print the migration SQL scripts in a file and run the `forkmigration.sql` created script in your db.
+
 
 
 # Config changes - config.py
