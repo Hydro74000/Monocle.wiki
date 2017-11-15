@@ -9,6 +9,12 @@ Refer to [DB Migration - alembic](https://github.com/Hydro74000/Monocle/wiki/DB-
 
 
 ## Migration from other forks
+
+* Best way (recommanded to avoid issues):  
+Just do a rename of your spawnpoint table to spawnpoints_old, and then drop all other tables, run `alembic upgrade head`, and then `insert into spawnpoints select * from spawnpoints_old;`
+You might need to specify field list in case structure changed between your fork and Monkey.
+
+* Simple way :  
 -- Run `alembic upgrade head --sql > forkmigration.sql` to print the migration SQL scripts in a file and run the `forkmigration.sql` created script in your db.
 
 
