@@ -67,15 +67,12 @@ Yes, for now the easiest thing is to copy the contents (except pickle files) to 
 
 **Q. What are the differences between known/unknown/more count in console display vs. map display?**
 
-The console display is based on pickle file data stored inside the cell ids.  The web.py map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. GetMapObjects returns a list of spawn points for S2 cells. Monocle will add those to the more queue so that it has places to go when runs out of unknown or if enabled in the config (`MORE_POINTS = True`)
+The console display is based on pickle file data stored inside the cell ids.  The web.py map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. 
+MORE_POINTS config is deprecated. Do not use. "more" will stay at 0.
 
 **Q. Why are there no or only a few Pokemon shown on my map?**
 
 The map only shows Pokemon for known spawns, so if you have just started scanning wait a bit until the spawns have been identified
-
-**Q. What does the `--no-pickle` flag do?**
-
-This mode tells Monocle to skip loading cell points from the pickle files (and use the database instead). It is also a good idea to use `--no-pickle` if you change or constrict your scan area since there will likely be mystery points from the old area in `spawns.pickle`.      Cell (MORE) points don't show up on the map.
 
 **Q. What does the `--bootstrap` flag do?**
 
@@ -101,13 +98,13 @@ If you have many more spawn points than you can keep up with, you can either be 
 If you can keep up with your spawn points you'll probably have workers ready before 90 seconds have passed.
 
 
-**Q: How can I use notification filters to send *everything* to the webhooks?**
+**Q: How can I use notification filters to send *everything*(pokemon) to the webhooks?**
 
 The easiest way:
 ```
 NOTIFY_IDS = None
 NOTIFY_RANKING = None
-ALWAYS_NOTIFY_IDS = tuple(range(1, 152))
+ALWAYS_NOTIFY_IDS = tuple(range(1, 251))
 ```
 But, it would be better to enable some filtering in Monocle so that it can skip sending stuff to the webhook that will be ignored anyways.  One option would be putting everything in NOTIFY_IDS and overriding their rarity scores.
 
