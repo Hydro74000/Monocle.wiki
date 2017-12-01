@@ -16,15 +16,13 @@ python3.6 scripts/import_accounts.py --level 30 yoru-accounts-file.csv --set-ins
 
 ## Notes
 
-1. `ACCOUNTS_CSV` and `ACCOUNTS` configs are deprecated.
+1. `accounts.pickle` and `accounts30.pickle` are deprecated. There are written only for debugging purposes.
 
-2. `accounts.pickle` and `accounts30.pickle` are deprecated. There are written only for debugging purposes.
+2. A new config INSTANCE_ID is introduced. Set it to a unique value for each instance. If not set, last 32 characters of current directory string will be used by default.
 
-3. A new config INSTANCE_ID is introduced. Set it to a unique value for each instance. If not set, last 32 characters of current directory string will be used by default.
+3. When an account is warned or banned or sbanned, they will be hibernated and flags saved in DB and will not be used again on next restart.
 
-4. When an account is warned or banned or sbanned, they will be hibernated and flags saved in DB and will not be used again on next restart.
-
-5. Wrong password or unverified email will cause hibernation with `credentials` and `unverified` as reasons respectively.
+4. Wrong password or unverified email will cause hibernation with `credentials` and `unverified` as reasons respectively.
 
 ## Configs introduced
 ```
