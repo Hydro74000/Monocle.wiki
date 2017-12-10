@@ -1,4 +1,4 @@
-#Creating fresh DB
+# Creating fresh DB
 Please create tour DB with utf8mb4 charset ! If not, you can have some unicode errors when a name contains accents or smileys :  
 `CREATE DATABASE monkey CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;`
 
