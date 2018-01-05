@@ -18,7 +18,7 @@ For some reason, if you need to run raw SQL for migration, run the dry-run. It w
 # FAQ
 
 ## I am having `command not found` error for alembic  
-Make sure `alembic`is installed` via `pip3[.6] install -r requirements.txt -U`.
+Make sure `alembic is installed` via `pip3[.6] install -r requirements.txt -U`.
 
 Alembic executables is located in the same folder as `python3`, `pip3[.6]`, etc commands. So if you usually run python with virtual environment, you would need to find alembic in the same directory.  
 
