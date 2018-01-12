@@ -7,7 +7,14 @@ Thanks to MonkeyTedBaker for his awesome job !
 It is required to use `https://github.com/Hydro74000/aiopogo` in requirements.txt. Other one will not work due tu GOHASH integration.  
 
 # DB Setup
-Refer to [DB Migration - alembic](https://github.com/Hydro74000/Monocle/wiki/DB-Migration-alembic) for details.
+Refer to [DB Migration - alembic](https://github.com/Hydro74000/Monocle/wiki/DB-Migration-alembic) for details/DB creation.  
+
+For a first installation, install requierements for Mysql/MariaDB:
+```
+apt-get install libmysqlclient-dev (or libmariadbclient-dev if mariadb used)
+pip3[.6] install ConfigParser
+pip3[.6] install mysqlclient
+```
 
 ## Fresh db
 -- Run alembic upgrade head
@@ -125,11 +132,5 @@ cd Python-3.6.0
 ./configure --enable-optimizations
 make
 make altinstall
-```
-Optional for Mysql/MariaDB:
-```
-apt-get install libmysqlclient-dev libmariadbclient-dev
-pip3.6 install ConfigParser
-pip3.6 install mysqlclient
 ```
 
