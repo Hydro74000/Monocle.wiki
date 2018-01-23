@@ -19,8 +19,6 @@ Run light cleanup (sightings, fort_sightings, mystery_sightings, raids) runs eve
     # Run light cleanup once (sightings, fort_sightings, mystery_sightings, raids)
     python3.6 cleanup.py --light
     
-    # Run heavy cleanup once (spawnpoints)
-    python3.6 cleanup.py --heavy
 ```
 
 # Windows
@@ -47,7 +45,7 @@ From the drop down menu "Action", select "Create Task..."
   4. Add arguments **"C:\Monocle\cleanup.py" --light** (or wherever your Monocle/cleanup.py is. Quotes around path needed here only.)
   5. Start in: **C:\Monocle** (or wherever your Monocle directory is
 
- ` Repeat these steps for --heavy & --swapin, change **Repeat task every: 1 hour**_`
+ ` Repeat these steps for --swapin, change **Repeat task every: 1 hour**_`
 
 # Log
 Cleanup logs will be recorded in logs/cron.log
