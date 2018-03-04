@@ -26,7 +26,7 @@ pip3[.6] install mysqlclient
 
 -- Export the spawnpoint table from your existing `database mysqldump -p CURRENTDATABASENAME spawnpoints > spawnpoints.sql;` 
 
--- Create a new database `CREATE DATABASE hydro CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;` and import the old spawnpoints 'mysql -p hydro < spawnpoints.sql;' 
+-- Create a new database `CREATE DATABASE hydro CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;` and import the old spawnpoints `mysql -p hydro < spawnpoints.sql;` 
 
 -- Then just do a rename of the spawnpoint table to spawnpoints_old, run `alembic upgrade head`, and then `insert into spawnpoints select * from spawnpoints_old;`  
 You might need to specify field list in case structure changed between your fork and Monkey.
