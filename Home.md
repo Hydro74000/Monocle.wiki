@@ -24,7 +24,7 @@ pip3[.6] install mysqlclient
 
 * **Recommended way** (best to avoid issues):
 
--- Export the spawnpoint table from your existing `database mysqldump -p CURRENTDATABASENAME spawnpoints > spawnpoints.sql;` 
+-- Export the spawnpoint table from your existing database `mysqldump -p CURRENTDATABASENAME spawnpoints > spawnpoints.sql;` 
 
 -- Create a new database `CREATE DATABASE hydro CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;` and import the old spawnpoints `mysql -p hydro < spawnpoints.sql;` 
 
